@@ -1,0 +1,10 @@
+# 语言包，不填默认为english.toml
+language_pack = ""
+# 服务器名，用于在终端和Windows通知里标记
+server_name = ""
+# Java路径
+java_path = ""
+# Java参数
+java_param = ""
+# 在（ ）分钟内崩溃三次进入安全模式
+safe_crash_threshold = 15
